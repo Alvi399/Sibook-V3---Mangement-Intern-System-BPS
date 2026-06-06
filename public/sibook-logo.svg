@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap');
+      .logo-text {
+        font-family: 'Instrument Serif', serif;
+        font-size: 64px;
+        font-weight: bold;
+        fill: #2C1F14; /* Ink color */
+      }
+      .logo-italic {
+        font-style: italic;
+      }
+    </style>
+  </defs>
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" class="logo-text">
+    <tspan class="logo-italic">Si</tspan><tspan>book</tspan>
+  </text>
+</svg>

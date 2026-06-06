@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Bebas+Neue&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-terra: #D97D55;
+  --color-cream: #F4E9D7;
+  --color-sage: #B8C4A9;
+  --color-steel: #6FA4AF;
+  --color-ink: #2C1F14;
+  --color-card: #FAEEDD;
+
+  --font-mono: "DM Mono", monospace;
+  --font-serif: "Newsreader", serif;
+  --font-instrument: "Instrument Serif", serif;
+  --font-display: "Bebas Neue", sans-serif;
+
+  --shadow-hard: 4px 4px 0 #2C1F14;
+  --shadow-hard-sm: 3px 3px 0 #2C1F14;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-ink font-mono;
+  }
+}
+
+@layer components {
+  .border-ink {
+    @apply border-ink border-[2.5px];
+  }
+  
+  .shadow-hard {
+    @apply shadow-[4px_4px_0_#2C1F14];
+  }
+
+  .btn-primary {
+    @apply bg-terra text-cream border-ink shadow-hard px-6 py-2 uppercase font-bold tracking-widest text-[11px] transition-all hover:-translate-y-[2px] hover:-translate-x-[2px] active:translate-y-0 active:translate-x-0 active:shadow-none;
+  }
+
+  .btn-secondary {
+    @apply bg-steel text-cream border-ink shadow-hard px-6 py-2 uppercase font-bold tracking-widest text-[11px] transition-all hover:-translate-y-[2px] hover:-translate-x-[2px] active:translate-y-0 active:translate-x-0 active:shadow-none;
+  }
+}
+
+@layer utilities {
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(calc(-50% - 1rem)); }
+  }
+
+  .animate-marquee {
+    animation: marquee 40s linear infinite;
+  }
+
+  .animate-marquee:hover {
+    animation-play-state: paused;
+  }
+}
